@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build-meta"
+
+[project]
+name = "smart_home_cli"
+version = "1.0.0"
+authors = [
+    { name = "Владислав Колєснік", email = "vlad.kolesnik@vntu.edu.ua" }
+]
+description = "Консольний застосунок для управління "Розумний будинок"  (Курсова робота ВНТУ)
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+smart-home = "main:main"
